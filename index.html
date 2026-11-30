@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>75 Days Challenge</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head><link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#101827">
+<body>
+
+  <main class="container">
+
+    <header class="header">
+      <p class="tag">YOUR PERSONAL JOURNEY</p>
+      <h1>75 Days Challenge</h1>
+      <p class="subtitle">Small steps. Big changes.</p>
+    </header>
+
+    <section class="card">
+      <div class="top-row">
+        <h2 id="day">DAY 1 / 75</h2>
+        <span id="percent">0%</span>
+      </div>
+
+      <div class="progress-track">
+        <div id="bar" class="progress-fill"></div>
+      </div>
+
+      <p id="count">0 / 5 Tasks Completed</p>
+    </section>
+
+    <section class="card">
+      <h2>Daily Tasks</h2>
+      <p class="muted">Complete all five daily tasks.</p>
+
+      <div class="tasks">
+        <label class="task">
+          <input type="checkbox" class="habit-checkbox">
+          <span>Get Enough Sleep</span>
+        </label>
+
+        <label class="task">
+          <input type="checkbox" class="habit-checkbox">
+          <span>Daily Physical Activity</span>
+        </label>
+
+        <label class="task">
+          <input type="checkbox" class="habit-checkbox">
+          <span>Read a Book</span>
+        </label>
+
+        <label class="task">
+          <input type="checkbox" class="habit-checkbox">
+          <span>Track Water Intake</span>
+        </label>
+
+        <label class="task">
+          <input type="checkbox" class="habit-checkbox">
+          <span>Daily Progress Record</span>
+        </label>
+      </div>
+    </section>
+
+    <!-- NEW EXERCISE LIBRARY -->
+
+    <section class="card" id="exercise-library">
+
+      <h2>🏋️ Exercise Library</h2>
+      <p class="muted">
+        Explore exercises and learn how to perform them.
+      </p>
+
+      <div class="exercise-category">
+        <h3>🔥 Warm-up Exercises (10)</h3>
+        <div id="warmup-list" class="exercise-list"></div>
+      </div>
+
+      <div class="exercise-category">
+        <h3>❤️ Cardio Exercises (10)</h3>
+        <div id="cardio-list" class="exercise-list"></div>
+      </div>
+
+      <div class="exercise-category">
+        <h3>💪 Physical & Strength Exercises (20)</h3>
+        <div id="strength-list" class="exercise-list"></div>
+      </div>
+
+    </section>
+
+    <section class="card">
+      <h2>75 Days Calendar</h2>
+      <p class="muted">Tap any day to view its progress.</p>
+      <div id="calendar" class="calendar"></div>
+    </section>
+
+    <footer>
+      <p>75 DAYS • ONE GOAL • YOUR JOURNEY</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>

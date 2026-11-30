@@ -1,0 +1,184 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #10131c;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 20px 12px;
+}
+
+.container {
+  width: 100%;
+  max-width: 650px;
+  margin: auto;
+}
+
+.header {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.tag {
+  color: #36db8a;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.subtitle, .muted {
+  color: #a5adbd;
+  font-size: 14px;
+}
+
+.card {
+  background: #1b2030;
+  border: 1px solid #30394b;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+.card h2 {
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.top-row h2 {
+  margin: 0;
+}
+
+#percent {
+  color: #36db8a;
+  font-weight: bold;
+}
+
+.progress-track {
+  height: 12px;
+  background: #30394b;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0%;
+  background: #36db8a;
+  border-radius: 20px;
+  transition: width 0.3s;
+}
+
+#count {
+  color: #a5adbd;
+  font-size: 13px;
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  background: #252c3e;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.task input {
+  width: 19px;
+  height: 19px;
+  accent-color: #36db8a;
+  cursor: pointer;
+}
+
+.calendar {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.day-box {
+  min-height: 60px;
+  background: #252c3e;
+  border: 1px solid #394257;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+}
+
+.day-box small {
+  font-size: 11px;
+  color: #a5adbd;
+}
+
+.day-box.today {
+  border-color: #36db8a;
+}
+
+.day-box.selected {
+  background: #174d3b;
+  border: 2px solid #36db8a;
+}
+
+.day-box.done {
+  background: #183d35;
+}
+
+.day-box:active {
+  transform: scale(0.96);
+}
+
+footer {
+  text-align: center;
+  color: #758096;
+  font-size: 11px;
+  padding: 20px 0;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 380px) {
+  .calendar {
+    gap: 6px;
+  }
+
+  .day-box {
+    min-height: 52px;
+    font-size: 13px;
+  }
+
+  h1 {
+    font-size: 25px;
+  }
+}

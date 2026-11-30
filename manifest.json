@@ -1,0 +1,9 @@
+{
+  "name": "75 Days Challenge",
+  "short_name": "75 Challenge",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "description": "Your personal 75 Days Fitness Journey"
+}
